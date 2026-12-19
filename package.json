@@ -1,10 +1,10 @@
 {
   "name": "mobile",
   "version": "1.0.0",
-  "description": "404GB Android app (Capacitor wrapper with native background backup)",
+  "description": "404 Android app (Capacitor wrapper with native background backup)",
   "main": "index.js",
   "scripts": {
-    "assets": "node scripts/generate-brand-assets.mjs",
+    "assets": "node scripts/generate-brand-assets.mjs && node scripts/generate-app-icons.mjs",
     "sync": "cap sync android"
   },
   "keywords": [],

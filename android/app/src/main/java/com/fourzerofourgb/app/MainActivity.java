@@ -14,6 +14,8 @@ public class MainActivity extends BridgeActivity {
         // plugin list (this class's Bridge.Builder field is already
         // constructed by the time this method runs).
         registerPlugin(BackupPlugin.class);
+        registerPlugin(AppIconPlugin.class);
+        registerPlugin(StudioPlugin.class);
         super.onCreate(savedInstanceState);
     }
 

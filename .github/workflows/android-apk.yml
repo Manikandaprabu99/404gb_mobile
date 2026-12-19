@@ -260,5 +260,5 @@ jobs:
           gh release create android-latest 404gb.apk \
             --target "$GITHUB_SHA" \
             --prerelease \
-            --title "404GB Android (latest build)" \
+            --title "404 Android (latest build)" \
             --notes "Debug build from commit ${GITHUB_SHA::7}. Sideload onto your own phone only."

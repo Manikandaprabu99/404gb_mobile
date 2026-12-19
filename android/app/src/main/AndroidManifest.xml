@@ -19,11 +19,6 @@
             android:launchMode="singleTask"
             android:exported="true">
 
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-
             <!-- GitHub sign-in finishes in Chrome, which returns here via com.fourzerofourgb.app://auth -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
@@ -33,6 +28,61 @@
             </intent-filter>
 
         </activity>
+
+        <!-- Launcher entries, one per app icon (Settings › Appearance › App icon); AppIconPlugin
+             keeps exactly one enabled. -->
+        <activity-alias
+            android:name=".IconPortal"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_portal"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_portal_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconFrames"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_frames"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_frames_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconGlitch"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_glitch"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_glitch_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconOrb"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_orb"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_orb_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
 
         <provider
             android:name="androidx.core.content.FileProvider"
